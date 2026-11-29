@@ -12,16 +12,19 @@
 - **Proof:** Screenshot attached
 - **Severity:** Low - Doesn't block buying, but UI inconsistency
 
-## Bug 2: Login Session Not Persistent + Logout / Delete Missing - HIGH
+## Bug 2: REVISED - Clicking "Signup / Login" While Logged In Logs User Out Without Warning - MEDIUM
 - **Page:** All pages after Signup
 - **Steps:**
-1. Create new account as Sam Test
-2. Click Continue
-3. Homepage shows "Logged in as Sam Test" but NO Logout / Delete Account
-4. Click Products / Cart / Home
-- **Expected:** Header always shows "Logged in as Sam Test" + Logout + Delete Account on every page. Session stays active until Logout.
-- **Actual:**   After navigating to Products, Cart, or Home, header reverts to "Signup / Login". User appears logged out. No Logout option even when logged in.
+1. Login as Sam Test
+2. Verify header shows "Logged in as Sam Test" 3
+3. Click "Signup / Login" in header
+4. Click Home / Products
+- **Expected:** Either:
+  A) Header still shows "Logged in as Sam Test" and user stays logged in, OR
+  B) Site blocks access to login page and shows "You are already logged in" OR
+  C) At least warns "You will be logged out"
+- **Actual:** User is silently logged out. Header reverts to "Signup / Login" with no warning, no confirmation, no Logout click. User loses session.
 - **Screenshot** ![Test 2 - Account Creation](project5-test2-account-created.png)
 - **Screenshot** ![Test 3 - Show Not Logged In](project5-test3-shows-not-logged-in.png)
-- **Proof:** Screenshot of Products page showing Signup/Login instead of Logged in as Sam Test
-- **Severity:** HIGH - User can't stay logged in, can't logout, can't delete account, checkout will fail / confuse user
+- **Proof:** Screenshot before (logged in) vs after (logged out)
+- **Severity:** User is silently logged out. Header reverts to "Signup / Login" with no warning, no confirmation, no Logout click. User loses session.
