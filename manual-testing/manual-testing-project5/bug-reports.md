@@ -26,6 +26,6 @@
 - **Actual:** User is silently logged out. Header reverts to "Signup / Login" with no warning, no confirmation, no Logout click. User loses session.
 - **Screenshot:** ![Test 2 - Account Creation](project5-test2-account-created.png)
 - **Screenshot:** ![Test 3 - Show Not Logged In](project5-test3-shows-not-logged-in.png)
-- **Screenshot:** ![Test 3a - Show Not Logged In](project5-testa3-shows-not-logged-in.png)
+- **Screenshot:** ![Test 3a - Show Not Logged In](project5-test3a-shows-not-logged-in.png)
 - **Proof:** Screenshot before (logged in) vs after (logged out)
 - **Severity:** User is silently logged out. Header reverts to "Signup / Login" with no warning, no confirmation, no Logout click. User loses session.
