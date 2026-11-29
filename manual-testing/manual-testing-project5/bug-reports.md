@@ -8,7 +8,7 @@
 3. Compare 3 product cards side-by-side
 - **Expected:** All product images same size, all cards same height, buttons aligned
 - **Actual:**  Middle card (Premium Polo T-Shirts) image is shorter, card is shorter, buttons are misaligned. Images have different aspect ratios / cropping.
-- **Screenshot/Proof:** ![Test 1 - Image Not Proportional](project5-Test1-Image-Not-Proportional.png)
+- **Screenshot:** ![Test 1 - Image Not Proportional](project5-Test1-Image-Not-Proportional.png)
 - **Proof:** Screenshot attached
 - **Severity:** Low - Doesn't block buying, but UI inconsistency
 
@@ -24,7 +24,8 @@
   B) Site blocks access to login page and shows "You are already logged in" OR
   C) At least warns "You will be logged out"
 - **Actual:** User is silently logged out. Header reverts to "Signup / Login" with no warning, no confirmation, no Logout click. User loses session.
-- **Screenshot** ![Test 2 - Account Creation](project5-test2-account-created.png)
-- **Screenshot** ![Test 3 - Show Not Logged In](project5-test3-shows-not-logged-in.png)
+- **Screenshot:** ![Test 2 - Account Creation](project5-test2-account-created.png)
+- **Screenshot:** ![Test 3 - Show Not Logged In](project5-test3-shows-not-logged-in.png)
+- **Screenshot:** ![Test 3a - Show Not Logged In](project5-testa3-shows-not-logged-in.png)
 - **Proof:** Screenshot before (logged in) vs after (logged out)
 - **Severity:** User is silently logged out. Header reverts to "Signup / Login" with no warning, no confirmation, no Logout click. User loses session.
